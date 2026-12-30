@@ -2,13 +2,13 @@
 
 <div align="center">
   <a href="https://kartikaslia.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=BD93F9&center=true&vCenter=true&width=640&lines=Building+the+worlds+where+AI+learns;RL+environments+that+can't+be+gamed;Production+AI+systems+that+stay+up;Backend+%26+cloud+infrastructure" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=BD93F9&center=true&vCenter=true&width=640&lines=Building+the+worlds+where+AI+learns;RL+environments+that+can't+be+gamed;Scaling+AI+training+%26+safety+evals;Cybersecurity+%26+local-AI+red-teaming;Production+AI+systems+that+stay+up;Backend+%26+cloud+infrastructure" alt="Typing intro" />
   </a>
 </div>
 
 <p align="center">
   <a href="https://kartikaslia.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-kartikaslia.vercel.app-bd93f9?style=for-the-badge&logo=vercel&logoColor=white&labelColor=282a36" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/kartik-aslia-1406b0248/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/kartik-aslia/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/iamKartikAslia"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:asliakartik@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -21,24 +21,29 @@
 
 I build things the way some people go on quests: pick up a weird problem, walk straight into the dangerous forest, and come back with a working system.
 
-These days that forest has two halves. On one side I build **RL environments, graders and reward-hacking defenses** for training and evaluating coding agents. On the other I ship the **production AI platforms, pipelines and cloud infrastructure** real users depend on. Either way I care about one thing: does it hold up under load, on deadline, with real users.
+These days that forest has two halves. On one side I build **RL environments, deterministic verifiers, and reward-hacking defenses** for scaling AI training and safety evaluations. On the other I ship **production AI platforms, cloud infrastructure, and cybersecurity controls** that real users depend on. Either way I care about one thing: does it hold up under load, on deadline, against someone trying to break it.
 
 If there's a dragon in the architecture, I usually go looking for it.
 
-- 🧪 **RL Environments Engineer** at Bespoke Labs: agentic coding tasks, delivery-QC gates, a parallel capture farm that took a 50-task batch from ~150 h to ~4 h
-- 🏗️ **Director of Technology** at Clarigen AI: founding engineer on three live AI products, scaled to 1000+ concurrent users, 200 ms → 50 ms APIs
-- 💼 Open to remote roles
+- 🧪 **Technical Contractor (RL Environments & Evals)** at **Askable** *(Nov 2026 – Present)*: Terminal-Bench 4 & frontier-code tasks in containerized Harbor environments (0/8 to 2/8 frontier pass-rate calibration, oracle 1.0 / no-op 0.0 gates, red-teaming & secure agent sandboxes)
+- 🛡️ **RL Environments Engineer (Contractor)** at **Bespoke Labs** *(Apr – Nov 2026)*: 100+ eval tasks, fail-closed query/leak verification gates, 50 reward-hack & 112 verifier-defect ledgers, solo 3-day Docker-in-Docker capture farm (~150 h to ~4 h)
+- 🏗️ **Director of Technology & Founding Engineer** at **ClarigenAI**: 3 live AI products, 96-tool LangGraph platform, 1,000+ concurrent users, 200 ms to 50 ms APIs, solo zero-trust Oracle-to-GCP migration, KMS + Syft SBOM / Grype CVE gating
+- 🕵️ **Sentinel**: zero-egress local-AI red-teaming swarm for authorized live enterprise penetration testing & remediation
 
 <br clear="right" />
 
 ---
 
-### 🌍 Open source & research
+### 🌍 Open source, security & research
 
 | Project | What I did |
 |---|---|
-| **[SREGym](https://github.com/SREGym/SREGym)**<br />*Can AI agents resolve production incidents?* | Merged **[#1130](https://github.com/SREGym/SREGym/pull/1130)** for SREGym 2.0: a regional MySQL failover incident with divergent writes and a recovery backlog, about 4k lines. |
-| **[Dense-LSTM Spacecraft Navigation](https://github.com/Skizzy-create/Lightweight-Dense-LSTM-Hybrid-Architecture-for-Real-Time-GPS-Denied-Spacecraft-Position-Estimation)**<br />*Research paper* | A lightweight Dense-LSTM hybrid for real-time, GPS-denied spacecraft position estimation. Paper, reports and notebooks. |
+| **[SREGym](https://github.com/SREGym/SREGym)**<br />*Contributor · Live AI SRE benchmark* | **[7 merged upstream PRs](https://github.com/SREGym/SREGym/pulls?q=is%3Apr+author%3ASkizzy-create+is%3Amerged)** (starting with [#1130](https://github.com/SREGym/SREGym/pull/1130): ~4k-line Kubernetes/Calico split-brain MySQL failover calibrated from 4/6 to 1/6 pass@1, plus Harbor migration, k3s diagnostics, netns readiness, and oracle stabilization) alongside **8 merged PRs** in SREGym's private held-out benchmark suite. |
+| **[skizzy-protocol](https://github.com/Skizzy-create/skizzy-protocol)**<br />*MCP Oversight & Control Harness* | JSON-RPC host and stdio MCP server in C# letting coding agents inspect and command systems with human-in-the-loop permission prompts, action audit logging, and a kill switch. |
+| **HomeRun Bench**<br />*Local LLM agent benchmark suite* | Frontier-style agent benchmark harness running local open-weight LLMs on a single RTX 5080 (coding, DevOps, cloud, cybersecurity, and research). |
+| **[Algorithmic Chain Encryption (ACE)](https://doi.org/10.1109/icaect68478.2026.11425894)**<br />*IEEE ICAECT 2026* | *Enhancing Cryptographic Security through Dynamic Sequential Multi-Algorithm Application* (K. Aslia, N. Kaur, R. Kumar; Jan 2026). |
+| **[Open vs. Closed-Source AI Models](https://uust.ru/media/documents/digital-publications/2025/038.pdf#page=46)**<br />*ITIDS'2024 Proceedings (UUST, 2025)* | *Understanding the Potential of Open and Closed-Source AI Models: A Comparative Study on Model Development and Distribution* (B. Kaur, K. Aslia, N. Samal; Vol. 2, Ed. 2, pp. 31–37, ISBN 978-5-7477-6073-8). |
+| **[Dense-LSTM Spacecraft Navigation](https://github.com/Skizzy-create/Lightweight-Dense-LSTM-Hybrid-Architecture-for-Real-Time-GPS-Denied-Spacecraft-Position-Estimation)**<br />*Research & code* | Lightweight Dense-LSTM hybrid for real-time, GPS-denied spacecraft position estimation (99.6% accuracy, 92% lower compute). Paper, reports, and notebooks. |
 
 ---
 
